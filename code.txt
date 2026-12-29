@@ -1,0 +1,14 @@
+.
+├── .github/
+│   └── workflows/
+│       └── build-apk.yml
+├── app/
+│   ├── build.gradle.kts
+│   └── src/
+│       └── main/
+│           ├── AndroidManifest.xml
+│           ├── java/com/voorbeeld/app/MainActivity.kt
+│           └── res/values/strings.xml
+├── build.gradle.kts
+├── gradle.properties
+└── settings.gradle.kts
